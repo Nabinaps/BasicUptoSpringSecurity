@@ -1,0 +1,23 @@
+#spring:
+#  profiles:
+#    active: prod
+#
+#---
+#spring:
+#  config:
+#    activate:
+#      on-profile: dev
+#server:
+#  port: 8081
+#app:
+#  message: "This is DEV environment"
+#
+#---
+#spring:
+#  config:
+#    activate:
+#      on-profile: prod
+#server:
+#  port: 8083
+#app:
+#  message: "This is PROD environment"
